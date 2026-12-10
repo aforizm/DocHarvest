@@ -49,7 +49,7 @@
 
 1. Скачайте `Copy-Documents.ps1` (или клонируйте репозиторий):
    ```powershell
-   git clone https://github.com/<ваш-ник>/DocHarvest.git
+   git clone https://github.com/aforizm/DocHarvest.git
    cd DocHarvest
    ```
 
